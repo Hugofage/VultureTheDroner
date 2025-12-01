@@ -1,0 +1,367 @@
+[Names]
+Svetozar Risticov
+Miroslav Risticin
+Dmitar Popovic
+Aleksandar Lukicov
+Milan Lukicic
+Nenad Radicenko
+Lazar Lukicic
+Veljko Stojanovev
+Vuk Jankovev
+Zdravko Petrovski
+Veselin Nikolicic
+Petar Popovski
+Stevan Radicski
+Veljko Bogdanovovich
+Bojan Filipovenko
+Lazar Markovev
+Nenad Radicski
+Veljko Jankovev
+Lazar Djordjevic
+Veselin Ivanovov
+Vladislav Djordjevin
+Mihailo Kovacevov
+Mihailo Ivanovov
+Bogdan Ivanovovich
+Zdravko Stojanovski
+Jovan Jankovenko
+Dobroslav Filipovin
+Darko Popovenko
+Veljko Bogdanovov
+Stanko Jankovic
+Zoran Kraljevovich
+Petar Petrovov
+Darko Markovev
+Bogdan Radicovich
+Zdravko Dragicic
+Zoran Kraljevev
+Radovan Kovacevski
+Radoslav Tomasevic
+Radoslav Kovacevenko
+Jovan Dragicin
+Branimir Tomasevev
+Nikola Kraljevovich
+Lazar Radicic
+Svetozar Dragicin
+Vuk Filipovenko
+Goran Dragicovich
+Miroslav Risticov
+Vuk Popovovich
+Zdravko Milosevenko
+Vuk Tomasevski
+Jovan Tomasevski
+Nenad Ivanovski
+Borislav Milosevev
+Vladislav Milosevev
+Milivoj Kovacevov
+Radovan Dragicin
+Vuk Risticin
+Jovan Petrovovich
+Miroslav Filipovenko
+Stevan Filipovov
+Dragomir Filipovski
+Goran Lukicic
+Milan Stojanovov
+Veselin Milosevin
+Bojan Djordjevovich
+Veselin Ilievovich
+Darko Filipovin
+Stevan Ilievov
+Mihailo Stojanovovich
+Aleksandar Filipovov
+Borislav Radicov
+Vladislav Popovovich
+Veljko Markovin
+Dragomir Nikolicski
+Miroslav Stojanovic
+Radoslav Stojanovov
+Borislav Dragicenko
+Veselin Radicski
+Goran Ilievovich
+Darko Jankovski
+Lazar Vasiljevovich
+Mihailo Vasiljevski
+Borislav Popovin
+Stanko Ilievev
+Jovan Stojanovev
+Svetozar Lukicin
+Stevan Filipovski
+Jovan Ivanovovich
+Jovan Vasiljevski
+Lazar Ivanovenko
+Vuk Djordjevov
+Jovan Stojanovic
+Petar Djordjevovich
+Mihailo Ilievic
+Bojan Risticov
+Bogdan Dragicenko
+Milivoj Vasiljevenko
+Miroslav Radicic
+Branimir Petrovin
+Miroslav Popovenko
+
+[Ranks]
+Private
+Private First Class
+Corporal
+Sergeant
+Staff Sergeant
+Sergeant First Class
+Master Sergeant
+First Sergeant
+Sergeant Major
+Warrant Officer
+Second Lieutenant
+First Lieutenant
+Captain
+Major
+Lieutenant Colonel
+Colonel
+Private
+Private First Class
+Corporal
+Sergeant
+Staff Sergeant
+Sergeant First Class
+Master Sergeant
+First Sergeant
+Sergeant Major
+Warrant Officer
+Second Lieutenant
+First Lieutenant
+Captain
+Major
+Lieutenant Colonel
+Colonel
+Private
+Private First Class
+Corporal
+Sergeant
+Staff Sergeant
+Sergeant First Class
+Master Sergeant
+First Sergeant
+Sergeant Major
+Warrant Officer
+Second Lieutenant
+First Lieutenant
+Captain
+Major
+Lieutenant Colonel
+Colonel
+Private
+Private First Class
+Corporal
+Sergeant
+Staff Sergeant
+Sergeant First Class
+Master Sergeant
+First Sergeant
+Sergeant Major
+Warrant Officer
+Second Lieutenant
+First Lieutenant
+Captain
+Major
+Lieutenant Colonel
+Colonel
+Private
+Private First Class
+Corporal
+Sergeant
+Staff Sergeant
+Sergeant First Class
+Master Sergeant
+First Sergeant
+Sergeant Major
+Warrant Officer
+Second Lieutenant
+First Lieutenant
+Captain
+Major
+Lieutenant Colonel
+Colonel
+Private
+Private First Class
+Corporal
+Sergeant
+Staff Sergeant
+Sergeant First Class
+Master Sergeant
+First Sergeant
+Sergeant Major
+Warrant Officer
+Second Lieutenant
+First Lieutenant
+Captain
+Major
+Lieutenant Colonel
+Colonel
+Private
+Private First Class
+Corporal
+Sergeant
+
+[DatesOfBirth]
+1998-09-07
+1974-12-30
+1971-02-14
+2003-04-07
+1982-05-04
+1980-12-26
+1980-01-06
+1976-04-05
+2003-01-14
+1974-08-07
+2000-05-10
+2003-03-24
+1994-06-19
+1973-11-25
+1996-06-27
+1988-12-04
+1971-06-05
+1971-05-04
+1974-03-16
+1979-10-23
+1980-06-08
+1992-09-01
+1997-01-02
+1971-03-11
+1995-03-06
+1978-12-02
+2002-02-13
+1999-02-25
+2001-06-17
+1994-06-12
+1988-10-26
+1979-11-21
+1990-02-24
+1996-06-07
+1982-06-24
+1970-04-17
+1977-02-28
+2001-04-26
+1988-12-16
+1985-04-06
+1982-06-19
+1976-12-22
+1979-08-29
+1985-02-05
+1974-08-02
+1974-02-28
+1987-01-16
+1974-05-04
+1986-02-07
+1985-06-06
+1997-01-30
+1981-11-12
+1971-12-13
+2002-09-25
+1990-08-11
+1994-01-20
+1975-08-08
+1986-12-24
+1973-07-15
+1994-10-06
+1983-02-25
+1998-03-14
+1997-09-29
+1986-03-23
+1995-11-25
+1978-08-17
+2001-08-09
+1973-02-13
+1972-01-21
+1999-08-31
+1980-03-22
+1982-12-25
+1973-07-31
+1980-06-11
+1974-07-13
+1987-01-19
+1982-06-21
+1990-05-04
+1998-07-08
+1986-05-14
+1977-04-18
+1986-08-10
+1985-12-08
+1979-05-26
+2000-01-24
+1981-12-23
+2001-06-25
+2000-08-30
+1999-01-26
+1973-03-15
+1997-04-29
+1998-06-26
+1977-09-04
+1993-12-17
+2002-09-16
+1980-12-24
+1977-05-01
+1990-09-26
+1987-01-08
+1982-02-09
+
+[Cities]
+Mirosk
+Veselosk
+Dobrogorsk
+Vukoovo
+Belosk
+Svetloany
+Vukograd
+Dobroovo
+Slavolin
+Miroovo
+Petroovo
+Velikoovac
+Draglin
+Slavoice
+Dragovo
+Zelenoany
+Radonik
+Branistan
+Slavograd
+Belolin
+Velikoburg
+Staroinci
+Belosk
+Slavopolje
+Kraljeinci
+Braniava
+Vukoovac
+Novosk
+Svetlostan
+Veselopolje
+Braninik
+Zelenostan
+Petroice
+Beloovac
+Staroany
+Veseloovo
+Veselosk
+Belosk
+Svetloice
+Dragice
+Dragany
+Slavoburg
+Starogorsk
+Velikoovo
+Petroany
+Kraljeovac
+Kraljeburg
+Belogorsk
+Svetlosk
+Branigrad
+Kraljenik
+Kraljeovo
+Kraljegorsk
+Veseloburg
+Belosk
+Vukogorsk
+Dobroava
+Vukoburg
+Velikoava
+Zelenoany

@@ -1,0 +1,485 @@
+{
+  "day": "Day04",
+  "subtitles": [
+    {
+      "startTime": 0.0,
+      "endTime": 5.0,
+      "text": "Coordinates: -10.193222, -8.366188 near Dranvik."
+    },
+    {
+      "startTime": 5.0,
+      "endTime": 10.0,
+      "text": "Coordinates: 84.358496, 3.960369 near Velgrad."
+    },
+    {
+      "startTime": 10.0,
+      "endTime": 15.0,
+      "text": "Coordinates: -58.910211, -47.803472 near Norholm."
+    },
+    {
+      "startTime": 15.0,
+      "endTime": 20.0,
+      "text": "Coordinates: 64.155962, 17.443812 near Zarnov."
+    },
+    {
+      "startTime": 20.0,
+      "endTime": 25.0,
+      "text": "Coordinates: -28.671773, 53.374883 near Brastov."
+    },
+    {
+      "startTime": 25.0,
+      "endTime": 30.0,
+      "text": "Coordinates: -96.496869, -15.408379 near Orelka."
+    },
+    {
+      "startTime": 30.0,
+      "endTime": 35.0,
+      "text": "Coordinates: 43.701328, 28.535398 near Vintar."
+    },
+    {
+      "startTime": 35.0,
+      "endTime": 40.0,
+      "text": "Coordinates: 68.046125, 8.482950 near Kreslin."
+    },
+    {
+      "startTime": 40.0,
+      "endTime": 45.0,
+      "text": "Coordinates: -91.501466, 13.364382 near Svarog."
+    },
+    {
+      "startTime": 45.0,
+      "endTime": 50.0,
+      "text": "Coordinates: 11.153524, 41.557949 near Belmark."
+    },
+    {
+      "startTime": 50.0,
+      "endTime": 55.0,
+      "text": "Coordinates: 85.581111, -30.050164 near Tarnov."
+    },
+    {
+      "startTime": 55.0,
+      "endTime": 60.0,
+      "text": "Coordinates: -14.136669, 25.559430 near Relvek."
+    },
+    {
+      "startTime": 60.0,
+      "endTime": 65.0,
+      "text": "Coordinates: -29.016002, -20.307166 near Drovak."
+    },
+    {
+      "startTime": 65.0,
+      "endTime": 70.0,
+      "text": "Coordinates: -103.854924, 4.462898 near Melvich."
+    },
+    {
+      "startTime": 70.0,
+      "endTime": 75.0,
+      "text": "Coordinates: 11.304985, 22.475371 near Harzov."
+    },
+    {
+      "startTime": 75.0,
+      "endTime": 80.0,
+      "text": "Coordinates: 53.666262, 10.059253 near Vargem."
+    },
+    {
+      "startTime": 80.0,
+      "endTime": 85.0,
+      "text": "Coordinates: -56.947095, 40.374982 near Larnet."
+    },
+    {
+      "startTime": 85.0,
+      "endTime": 90.0,
+      "text": "Coordinates: -106.775325, -1.188121 near Novisk."
+    },
+    {
+      "startTime": 90.0,
+      "endTime": 95.0,
+      "text": "Coordinates: 18.042273, 59.322458 near W\u00e9rhold."
+    },
+    {
+      "startTime": 95.0,
+      "endTime": 100.0,
+      "text": "Coordinates: -79.351856, -49.128956 near Kaldin."
+    },
+    {
+      "startTime": 100.0,
+      "endTime": 105.0,
+      "text": "Coordinates: 72.085509, 38.103238 near Fendrik."
+    },
+    {
+      "startTime": 105.0,
+      "endTime": 110.0,
+      "text": "Coordinates: 21.505973, 17.975835 near Vostek."
+    },
+    {
+      "startTime": 110.0,
+      "endTime": 115.0,
+      "text": "Coordinates: -96.446388, -36.004336 near Melzor."
+    },
+    {
+      "startTime": 115.0,
+      "endTime": 120.0,
+      "text": "Coordinates: -68.287997, -16.531899 near Gralvik."
+    },
+    {
+      "startTime": 120.0,
+      "endTime": 125.0,
+      "text": "Coordinates: -107.437638, 23.941321 near Serdin."
+    },
+    {
+      "startTime": 125.0,
+      "endTime": 130.0,
+      "text": "Coordinates: 18.772498, -26.790252 near Varnek."
+    },
+    {
+      "startTime": 130.0,
+      "endTime": 135.0,
+      "text": "Coordinates: -46.926651, 30.359760 near Dravok."
+    },
+    {
+      "startTime": 135.0,
+      "endTime": 140.0,
+      "text": "Coordinates: 41.259733, 3.858041 near Krenvik."
+    },
+    {
+      "startTime": 140.0,
+      "endTime": 145.0,
+      "text": "Coordinates: -81.180478, -49.065017 near Zelbor."
+    },
+    {
+      "startTime": 145.0,
+      "endTime": 150.0,
+      "text": "Coordinates: -66.425782, -43.176567 near Lomvik."
+    },
+    {
+      "startTime": 150.0,
+      "endTime": 155.0,
+      "text": "Coordinates: 79.133409, 45.576753 near Varnak."
+    },
+    {
+      "startTime": 155.0,
+      "endTime": 160.0,
+      "text": "Coordinates: 23.382455, 11.548213 near Derlin."
+    },
+    {
+      "startTime": 160.0,
+      "endTime": 165.0,
+      "text": "Coordinates: -7.394103, 42.538632 near Brelgor."
+    },
+    {
+      "startTime": 165.0,
+      "endTime": 170.0,
+      "text": "Coordinates: -106.759032, 28.691442 near Zarnet."
+    },
+    {
+      "startTime": 170.0,
+      "endTime": 175.0,
+      "text": "Coordinates: -72.213234, -33.601638 near Velmir."
+    },
+    {
+      "startTime": 175.0,
+      "endTime": 180.0,
+      "text": "Coordinates: -95.959695, 0.793561 near Drasil."
+    },
+    {
+      "startTime": 180.0,
+      "endTime": 185.0,
+      "text": "Coordinates: 12.185676, 34.971239 near Kervak."
+    },
+    {
+      "startTime": 185.0,
+      "endTime": 190.0,
+      "text": "Coordinates: -75.589289, 46.018173 near Silvar."
+    },
+    {
+      "startTime": 190.0,
+      "endTime": 195.0,
+      "text": "Coordinates: 33.696057, -40.369813 near Morvok."
+    },
+    {
+      "startTime": 195.0,
+      "endTime": 200.0,
+      "text": "Coordinates: 9.078127, 28.411589 near Dresnik."
+    },
+    {
+      "startTime": 200.0,
+      "endTime": 205.0,
+      "text": "Coordinates: -24.184471, -27.623872 near Belrik."
+    },
+    {
+      "startTime": 205.0,
+      "endTime": 210.0,
+      "text": "Coordinates: 66.875671, -3.095392 near Kaltor."
+    },
+    {
+      "startTime": 210.0,
+      "endTime": 215.0,
+      "text": "Coordinates: -65.168547, -28.832962 near Solvik."
+    },
+    {
+      "startTime": 215.0,
+      "endTime": 220.0,
+      "text": "Coordinates: 66.873456, 43.822896 near Tharnak."
+    },
+    {
+      "startTime": 220.0,
+      "endTime": 225.0,
+      "text": "Coordinates: 7.588677, -33.166869 near Norsel."
+    },
+    {
+      "startTime": 225.0,
+      "endTime": 230.0,
+      "text": "Coordinates: 57.685802, -50.194294 near Helvok."
+    },
+    {
+      "startTime": 230.0,
+      "endTime": 235.0,
+      "text": "Coordinates: 94.753049, -0.304618 near Merzak."
+    },
+    {
+      "startTime": 235.0,
+      "endTime": 240.0,
+      "text": "Coordinates: 31.717571, -48.128045 near Vorlin."
+    },
+    {
+      "startTime": 240.0,
+      "endTime": 245.0,
+      "text": "Coordinates: -108.670956, 8.794170 near Dranvik."
+    },
+    {
+      "startTime": 245.0,
+      "endTime": 250.0,
+      "text": "Coordinates: -45.312949, -52.933471 near Velgrad."
+    },
+    {
+      "startTime": 250.0,
+      "endTime": 255.0,
+      "text": "Coordinates: 21.016147, -49.080693 near Norholm."
+    },
+    {
+      "startTime": 255.0,
+      "endTime": 260.0,
+      "text": "Coordinates: -89.732611, 29.901664 near Zarnov."
+    },
+    {
+      "startTime": 260.0,
+      "endTime": 265.0,
+      "text": "Coordinates: -58.109041, 23.687898 near Brastov."
+    },
+    {
+      "startTime": 265.0,
+      "endTime": 270.0,
+      "text": "Coordinates: 60.849118, 34.331993 near Orelka."
+    },
+    {
+      "startTime": 270.0,
+      "endTime": 275.0,
+      "text": "Coordinates: 18.118363, 59.362882 near W\u00e9rhold."
+    },
+    {
+      "startTime": 275.0,
+      "endTime": 280.0,
+      "text": "Coordinates: 29.483614, 9.485968 near Kreslin."
+    },
+    {
+      "startTime": 280.0,
+      "endTime": 285.0,
+      "text": "Coordinates: 0.536847, -10.292415 near Svarog."
+    },
+    {
+      "startTime": 285.0,
+      "endTime": 290.0,
+      "text": "Coordinates: 60.800722, -21.134393 near Belmark."
+    },
+    {
+      "startTime": 290.0,
+      "endTime": 295.0,
+      "text": "Coordinates: -75.971214, 33.299975 near Tarnov."
+    },
+    {
+      "startTime": 295.0,
+      "endTime": 300.0,
+      "text": "Coordinates: 12.962675, 10.320107 near Relvek."
+    },
+    {
+      "startTime": 300.0,
+      "endTime": 305.0,
+      "text": "Coordinates: 27.077718, -33.809005 near Drovak."
+    },
+    {
+      "startTime": 305.0,
+      "endTime": 310.0,
+      "text": "Coordinates: 3.969946, -28.223983 near Melvich."
+    },
+    {
+      "startTime": 310.0,
+      "endTime": 315.0,
+      "text": "Coordinates: -27.457550, 30.801863 near Harzov."
+    },
+    {
+      "startTime": 315.0,
+      "endTime": 320.0,
+      "text": "Coordinates: -14.522043, 52.523649 near Vargem."
+    },
+    {
+      "startTime": 320.0,
+      "endTime": 325.0,
+      "text": "Coordinates: 13.082342, 11.386631 near Larnet."
+    },
+    {
+      "startTime": 325.0,
+      "endTime": 330.0,
+      "text": "Coordinates: 39.801998, -0.258583 near Novisk."
+    },
+    {
+      "startTime": 330.0,
+      "endTime": 335.0,
+      "text": "Coordinates: 36.844111, -14.361721 near Selgor."
+    },
+    {
+      "startTime": 335.0,
+      "endTime": 340.0,
+      "text": "Coordinates: 61.054889, -28.154481 near Kaldin."
+    },
+    {
+      "startTime": 340.0,
+      "endTime": 345.0,
+      "text": "Coordinates: -54.153875, 18.744265 near Fendrik."
+    },
+    {
+      "startTime": 345.0,
+      "endTime": 350.0,
+      "text": "Coordinates: -14.913362, -20.267168 near Vostek."
+    },
+    {
+      "startTime": 350.0,
+      "endTime": 355.0,
+      "text": "Coordinates: -44.847907, 36.919509 near Melzor."
+    },
+    {
+      "startTime": 355.0,
+      "endTime": 360.0,
+      "text": "Coordinates: 95.904023, 52.571602 near Gralvik."
+    },
+    {
+      "startTime": 360.0,
+      "endTime": 365.0,
+      "text": "Coordinates: -20.964100, 34.964371 near Serdin."
+    },
+    {
+      "startTime": 365.0,
+      "endTime": 370.0,
+      "text": "Coordinates: -24.933011, -30.877314 near Varnek."
+    },
+    {
+      "startTime": 370.0,
+      "endTime": 375.0,
+      "text": "Coordinates: -101.869776, -54.569363 near Dravok."
+    },
+    {
+      "startTime": 375.0,
+      "endTime": 380.0,
+      "text": "Coordinates: 73.941729, -41.706951 near Krenvik."
+    },
+    {
+      "startTime": 380.0,
+      "endTime": 385.0,
+      "text": "Coordinates: 20.412177, -20.814357 near Zelbor."
+    },
+    {
+      "startTime": 385.0,
+      "endTime": 390.0,
+      "text": "Coordinates: -60.892903, -35.626391 near Lomvik."
+    },
+    {
+      "startTime": 390.0,
+      "endTime": 395.0,
+      "text": "Coordinates: 104.604646, 38.810287 near Varnak."
+    },
+    {
+      "startTime": 395.0,
+      "endTime": 400.0,
+      "text": "Coordinates: -36.407360, -10.007682 near Derlin."
+    },
+    {
+      "startTime": 400.0,
+      "endTime": 405.0,
+      "text": "Coordinates: -73.745060, -52.495168 near Brelgor."
+    },
+    {
+      "startTime": 405.0,
+      "endTime": 410.0,
+      "text": "Coordinates: 79.769028, -44.978026 near Zarnet."
+    },
+    {
+      "startTime": 410.0,
+      "endTime": 415.0,
+      "text": "Coordinates: -103.196297, 47.971563 near Velmir."
+    },
+    {
+      "startTime": 415.0,
+      "endTime": 420.0,
+      "text": "Coordinates: 92.425211, 46.183299 near Drasil."
+    },
+    {
+      "startTime": 420.0,
+      "endTime": 425.0,
+      "text": "Coordinates: 69.760585, -21.159358 near Kervak."
+    },
+    {
+      "startTime": 425.0,
+      "endTime": 430.0,
+      "text": "Coordinates: -23.998388, 37.239699 near Silvar."
+    },
+    {
+      "startTime": 430.0,
+      "endTime": 435.0,
+      "text": "Coordinates: 6.589110, -6.651607 near Morvok."
+    },
+    {
+      "startTime": 435.0,
+      "endTime": 440.0,
+      "text": "Coordinates: 85.840915, 45.490429 near Dresnik."
+    },
+    {
+      "startTime": 440.0,
+      "endTime": 445.0,
+      "text": "Coordinates: -47.148558, 7.679701 near Belrik."
+    },
+    {
+      "startTime": 445.0,
+      "endTime": 450.0,
+      "text": "Coordinates: 78.933507, 2.412164 near Kaltor."
+    },
+    {
+      "startTime": 450.0,
+      "endTime": 455.0,
+      "text": "Coordinates: 85.329305, 17.413808 near Solvik."
+    },
+    {
+      "startTime": 455.0,
+      "endTime": 460.0,
+      "text": "Coordinates: -92.983430, -35.816464 near Tharnak."
+    },
+    {
+      "startTime": 460.0,
+      "endTime": 465.0,
+      "text": "Coordinates: 64.180822, 17.049826 near Norsel."
+    },
+    {
+      "startTime": 465.0,
+      "endTime": 470.0,
+      "text": "Coordinates: 40.944382, -49.543334 near Helvok."
+    },
+    {
+      "startTime": 470.0,
+      "endTime": 475.0,
+      "text": "Coordinates: -66.495749, -54.721456 near Merzak."
+    },
+    {
+      "startTime": 475.0,
+      "endTime": 480.0,
+      "text": "Coordinates: -78.906051, -36.043523 near Vorlin."
+    }
+  ]
+}

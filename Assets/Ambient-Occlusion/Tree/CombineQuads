@@ -1,0 +1,44 @@
+using UnityEngine;
+
+public class CombineQuads : MonoBehaviour
+{
+    void Start()
+    {
+        CombineMeshes();
+    }
+
+    void CombineMeshes()
+    {
+        // Get all child meshes
+        MeshFilter[] meshFilters = GetComponentsInChildren<MeshFilter>();
+        CombineInstance[] combine = new CombineInstance[meshFilters.Length];
+
+        for (int i = 0; i < meshFilters.Length; i++)
+        {
+            combine[i].mesh = meshFilters[i].sharedMesh;
+            combine[i].transform = meshFilters[i].transform.localToWorldMatrix;
+            meshFilters[i].gameObject.SetActive(false); // Disable child objects
+        }
+
+        // Create a new mesh and combine the child meshes into it
+        Mesh combinedMesh = new Mesh();
+        combinedMesh.CombineMeshes(combine);
+        
+        // Create a new GameObject to hold the combined mesh
+        GameObject combinedObject = new GameObject("CombinedTree");
+        MeshFilter combinedMeshFilter = combinedObject.AddComponent<MeshFilter>();
+        combinedMeshFilter.mesh = combinedMesh;
+
+        // Add a MeshRenderer and assign the material
+        MeshRenderer combinedMeshRenderer = combinedObject.AddComponent<MeshRenderer>();
+        combinedMeshRenderer.material = meshFilters[0].GetComponent<MeshRenderer>().sharedMaterial; // Use the material from the first quad
+
+        // Set the position of the combined object to the original object's position
+        combinedObject.transform.position = transform.position;
+        combinedObject.transform.rotation = transform.rotation;
+        combinedObject.transform.localScale = transform.localScale;
+
+        // Optionally, add a collider if needed
+        combinedObject.AddComponent<MeshCollider>().sharedMesh = combinedMesh;
+    }
+}

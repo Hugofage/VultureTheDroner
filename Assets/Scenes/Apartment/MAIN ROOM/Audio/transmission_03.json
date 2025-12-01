@@ -1,0 +1,26 @@
+{
+    "id": "transmission_03",
+    "speaker": "Control",
+    "subtitles": [
+        {
+            "time": 0.0,
+            "text": "Broadcast incoming."
+        },
+        {
+            "time": 1.8,
+            "text": "We have a delivery request available."
+        },
+        {
+            "time": 3.6,
+            "text": "Pickup location: the Harris Prison roof."
+        },
+        {
+            "time": 5.9,
+            "text": "Delivery location: the south side of Lectus Castle."
+        },
+        {
+            "time": 8.2,
+            "text": "Proceed when ready."
+        }
+    ]
+}

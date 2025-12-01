@@ -1,0 +1,12 @@
+[
+  {
+    "startTime": 16.0,
+    "endTime": 21.0,
+    "text": "Now I am become death, fear in the skies"
+  },
+  {
+    "startTime": 22.0,
+    "endTime": 25.0,
+    "text": "Die now, curse me in vain"
+  }
+]

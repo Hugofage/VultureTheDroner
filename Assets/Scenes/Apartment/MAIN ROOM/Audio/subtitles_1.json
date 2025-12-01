@@ -1,0 +1,484 @@
+{
+  "subtitles": [
+    {
+      "startTime": 0,
+      "endTime": 5,
+      "text": "Coordinates: 15.226079, 88.430900 near Lontan."
+    },
+    {
+      "startTime": 5,
+      "endTime": 10,
+      "text": "Coordinates: 0.135575, 96.114316 near Vikkelrom."
+    },
+    {
+      "startTime": 10,
+      "endTime": 15,
+      "text": "Coordinates: -7.456245, -78.011951 near Marvel."
+    },
+    {
+      "startTime": 15,
+      "endTime": 20,
+      "text": "Coordinates: -26.969275, 8.610178 near Solvelbrin."
+    },
+    {
+      "startTime": 20,
+      "endTime": 25,
+      "text": "Coordinates: -8.248330, 108.386384 near Tanmarlon."
+    },
+    {
+      "startTime": 25,
+      "endTime": 30,
+      "text": "Coordinates: 32.273316, -94.238530 near Valvelkel."
+    },
+    {
+      "startTime": 30,
+      "endTime": 35,
+      "text": "Coordinates: -46.218403, -106.442917 near Rommarter."
+    },
+    {
+      "startTime": 35,
+      "endTime": 40,
+      "text": "Coordinates: 13.463840, 107.555420 near Veltan."
+    },
+    {
+      "startTime": 40,
+      "endTime": 45,
+      "text": "Coordinates: 48.540730, 27.888756 near Solsarlon."
+    },
+    {
+      "startTime": 45,
+      "endTime": 50,
+      "text": "Coordinates: 35.648438, 108.377338 near Brintan."
+    },
+    {
+      "startTime": 50,
+      "endTime": 55,
+      "text": "Coordinates: -48.006845, 36.131889 near Norromvik."
+    },
+    {
+      "startTime": 55,
+      "endTime": 60,
+      "text": "Coordinates: -31.606341, -52.260476 near Brinkel."
+    },
+    {
+      "startTime": 60,
+      "endTime": 65,
+      "text": "Coordinates: -39.219164, -83.650092 near Brinbal."
+    },
+    {
+      "startTime": 65,
+      "endTime": 70,
+      "text": "Coordinates: 0.579246, 107.049840 near Dinter."
+    },
+    {
+      "startTime": 70,
+      "endTime": 75,
+      "text": "Coordinates: 48.194240, 3.760821 near Sarsarter."
+    },
+    {
+      "startTime": 75,
+      "endTime": 80,
+      "text": "Coordinates: 40.845946, -100.091146 near Kelbrinter."
+    },
+    {
+      "startTime": 80,
+      "endTime": 85,
+      "text": "Coordinates: 8.445349, 62.175083 near Balkresar."
+    },
+    {
+      "startTime": 85,
+      "endTime": 90,
+      "text": "Coordinates: 17.242009, -27.101369 near Terkresol."
+    },
+    {
+      "startTime": 90,
+      "endTime": 95,
+      "text": "Coordinates: -27.572951, 88.415850 near Brinvaltan."
+    },
+    {
+      "startTime": 95,
+      "endTime": 100,
+      "text": "Coordinates: -5.132046, -26.592087 near Romkel."
+    },
+    {
+      "startTime": 100,
+      "endTime": 105,
+      "text": "Coordinates: 22.665552, -99.706360 near Lonlon."
+    },
+    {
+      "startTime": 105,
+      "endTime": 110,
+      "text": "Coordinates: 17.437064, 1.968645 near Dinsarlon."
+    },
+    {
+      "startTime": 110,
+      "endTime": 115,
+      "text": "Coordinates: -3.274989, 82.931843 near Romsol."
+    },
+    {
+      "startTime": 115,
+      "endTime": 120,
+      "text": "Coordinates: 11.655650, -92.745187 near Tanrom."
+    },
+    {
+      "startTime": 120,
+      "endTime": 125,
+      "text": "Coordinates: 59.367373, 18.126818 near W\u00e9rhold."
+    },
+    {
+      "startTime": 125,
+      "endTime": 130,
+      "text": "Coordinates: 4.729571, -50.247625 near Kellon."
+    },
+    {
+      "startTime": 130,
+      "endTime": 135,
+      "text": "Coordinates: 30.565447, 43.609150 near Norkrelon."
+    },
+    {
+      "startTime": 135,
+      "endTime": 140,
+      "text": "Coordinates: -41.577908, -103.295938 near Norvik."
+    },
+    {
+      "startTime": 140,
+      "endTime": 145,
+      "text": "Coordinates: -38.347730, -85.947218 near Solvellon."
+    },
+    {
+      "startTime": 145,
+      "endTime": 150,
+      "text": "Coordinates: 34.704278, -12.136867 near Dinbrin."
+    },
+    {
+      "startTime": 150,
+      "endTime": 155,
+      "text": "Coordinates: 28.834816, -39.714605 near Velbal."
+    },
+    {
+      "startTime": 155,
+      "endTime": 160,
+      "text": "Coordinates: -4.587029, 6.982734 near Valsol."
+    },
+    {
+      "startTime": 160,
+      "endTime": 165,
+      "text": "Coordinates: -2.646377, 6.297917 near Brinnorrom."
+    },
+    {
+      "startTime": 165,
+      "endTime": 170,
+      "text": "Coordinates: 11.318300, -12.701510 near Vellonval."
+    },
+    {
+      "startTime": 170,
+      "endTime": 175,
+      "text": "Coordinates: 20.418527, 58.728327 near Dinrom."
+    },
+    {
+      "startTime": 175,
+      "endTime": 180,
+      "text": "Coordinates: 31.893885, -4.496463 near Brinsarmar."
+    },
+    {
+      "startTime": 180,
+      "endTime": 185,
+      "text": "Coordinates: 45.904162, 52.974113 near Rombrinbal."
+    },
+    {
+      "startTime": 185,
+      "endTime": 190,
+      "text": "Coordinates: 10.779938, 21.464583 near Kretan."
+    },
+    {
+      "startTime": 190,
+      "endTime": 195,
+      "text": "Coordinates: 17.073179, -101.935526 near Terbrinbrin."
+    },
+    {
+      "startTime": 195,
+      "endTime": 200,
+      "text": "Coordinates: 12.350138, -43.042287 near Marrom."
+    },
+    {
+      "startTime": 200,
+      "endTime": 205,
+      "text": "Coordinates: 25.342760, -30.097499 near Tankre."
+    },
+    {
+      "startTime": 205,
+      "endTime": 210,
+      "text": "Coordinates: -15.332190, 70.451843 near Brinsarmar."
+    },
+    {
+      "startTime": 210,
+      "endTime": 215,
+      "text": "Coordinates: 31.224629, 7.529975 near Sarsarter."
+    },
+    {
+      "startTime": 215,
+      "endTime": 220,
+      "text": "Coordinates: 5.527747, 21.036430 near Dinrom."
+    },
+    {
+      "startTime": 220,
+      "endTime": 225,
+      "text": "Coordinates: 21.379111, 106.117753 near Brinvaltan."
+    },
+    {
+      "startTime": 225,
+      "endTime": 230,
+      "text": "Coordinates: -43.785683, 4.748091 near Kretan."
+    },
+    {
+      "startTime": 230,
+      "endTime": 235,
+      "text": "Coordinates: 6.760214, 80.463222 near Valvelkel."
+    },
+    {
+      "startTime": 235,
+      "endTime": 240,
+      "text": "Coordinates: -21.197776, -40.893836 near Brinbal."
+    },
+    {
+      "startTime": 240,
+      "endTime": 245,
+      "text": "Coordinates: 43.644428, -61.287850 near Terbrinbrin."
+    },
+    {
+      "startTime": 245,
+      "endTime": 250,
+      "text": "Coordinates: 20.620729, -86.032678 near Marvel."
+    },
+    {
+      "startTime": 250,
+      "endTime": 255,
+      "text": "Coordinates: 3.000247, -73.738910 near Brinnorrom."
+    },
+    {
+      "startTime": 255,
+      "endTime": 260,
+      "text": "Coordinates: 51.138867, -53.828576 near Lontan."
+    },
+    {
+      "startTime": 260,
+      "endTime": 265,
+      "text": "Coordinates: -41.688180, 94.371866 near Tankre."
+    },
+    {
+      "startTime": 265,
+      "endTime": 270,
+      "text": "Coordinates: 21.273023, -8.468618 near Valsol."
+    },
+    {
+      "startTime": 270,
+      "endTime": 275,
+      "text": "Coordinates: -37.205372, -44.530078 near Norvik."
+    },
+    {
+      "startTime": 275,
+      "endTime": 280,
+      "text": "Coordinates: 32.592706, 51.447802 near Rommarter."
+    },
+    {
+      "startTime": 280,
+      "endTime": 285,
+      "text": "Coordinates: -31.981873, -28.031116 near Romsol."
+    },
+    {
+      "startTime": 285,
+      "endTime": 290,
+      "text": "Coordinates: -46.310108, 59.272996 near Solsarlon."
+    },
+    {
+      "startTime": 290,
+      "endTime": 295,
+      "text": "Coordinates: -48.116369, -8.905198 near Dinsarlon."
+    },
+    {
+      "startTime": 295,
+      "endTime": 300,
+      "text": "Coordinates: -2.584277, 15.439660 near Rombrinbal."
+    },
+    {
+      "startTime": 300,
+      "endTime": 305,
+      "text": "Coordinates: 59.371865, 18.135272 near W\u00e9rhold."
+    },
+    {
+      "startTime": 305,
+      "endTime": 310,
+      "text": "Coordinates: 29.566308, 56.176332 near Veltan."
+    },
+    {
+      "startTime": 310,
+      "endTime": 315,
+      "text": "Coordinates: -44.688482, -90.295847 near Dinter."
+    },
+    {
+      "startTime": 315,
+      "endTime": 320,
+      "text": "Coordinates: -13.102032, 95.383276 near Solvellon."
+    },
+    {
+      "startTime": 320,
+      "endTime": 325,
+      "text": "Coordinates: -4.440497, 9.380551 near Brinkel."
+    },
+    {
+      "startTime": 325,
+      "endTime": 330,
+      "text": "Coordinates: 47.414629, -35.318974 near Tanmarlon."
+    },
+    {
+      "startTime": 330,
+      "endTime": 335,
+      "text": "Coordinates: -11.231409, 92.490891 near Vikkelrom."
+    },
+    {
+      "startTime": 335,
+      "endTime": 340,
+      "text": "Coordinates: -11.241813, 59.519522 near Norromvik."
+    },
+    {
+      "startTime": 340,
+      "endTime": 345,
+      "text": "Coordinates: 10.928551, 107.599764 near Dinbrin."
+    },
+    {
+      "startTime": 345,
+      "endTime": 350,
+      "text": "Coordinates: 12.786465, -13.398446 near Terkresol."
+    },
+    {
+      "startTime": 350,
+      "endTime": 355,
+      "text": "Coordinates: -44.388701, 79.490975 near Kelbrinter."
+    },
+    {
+      "startTime": 355,
+      "endTime": 360,
+      "text": "Coordinates: 4.278757, 41.051707 near Norkrelon."
+    },
+    {
+      "startTime": 360,
+      "endTime": 365,
+      "text": "Coordinates: 53.468225, 45.291470 near Lonlon."
+    },
+    {
+      "startTime": 365,
+      "endTime": 370,
+      "text": "Coordinates: -17.155575, -54.537684 near Vellonval."
+    },
+    {
+      "startTime": 370,
+      "endTime": 375,
+      "text": "Coordinates: -35.159040, 44.580452 near Solvelbrin."
+    },
+    {
+      "startTime": 375,
+      "endTime": 380,
+      "text": "Coordinates: 28.890311, -12.986597 near Marrom."
+    },
+    {
+      "startTime": 380,
+      "endTime": 385,
+      "text": "Coordinates: -4.397964, -61.760519 near Velbal."
+    },
+    {
+      "startTime": 385,
+      "endTime": 390,
+      "text": "Coordinates: 16.588215, -88.943941 near Balkresar."
+    },
+    {
+      "startTime": 390,
+      "endTime": 395,
+      "text": "Coordinates: 45.956866, -41.138810 near Romkel."
+    },
+    {
+      "startTime": 395,
+      "endTime": 400,
+      "text": "Coordinates: -2.298964, -44.850882 near Kellon."
+    },
+    {
+      "startTime": 400,
+      "endTime": 405,
+      "text": "Coordinates: 33.821073, -40.397084 near Tanrom."
+    },
+    {
+      "startTime": 405,
+      "endTime": 410,
+      "text": "Coordinates: 37.608676, -40.865281 near Brintan."
+    },
+    {
+      "startTime": 410,
+      "endTime": 415,
+      "text": "Coordinates: -12.954165, -57.587767 near Kretan."
+    },
+    {
+      "startTime": 415,
+      "endTime": 420,
+      "text": "Coordinates: 32.289333, -80.496143 near Terkresol."
+    },
+    {
+      "startTime": 420,
+      "endTime": 425,
+      "text": "Coordinates: 17.396518, 39.356029 near Dinsarlon."
+    },
+    {
+      "startTime": 425,
+      "endTime": 430,
+      "text": "Coordinates: 35.963458, 66.534439 near Dinsarlon."
+    },
+    {
+      "startTime": 430,
+      "endTime": 435,
+      "text": "Coordinates: 8.089308, -39.468871 near Velbal."
+    },
+    {
+      "startTime": 435,
+      "endTime": 440,
+      "text": "Coordinates: 38.234583, 70.559847 near Valvelkel."
+    },
+    {
+      "startTime": 440,
+      "endTime": 445,
+      "text": "Coordinates: 4.016236, 94.488443 near Dinbrin."
+    },
+    {
+      "startTime": 445,
+      "endTime": 450,
+      "text": "Coordinates: 28.847415, 71.976586 near Solsarlon."
+    },
+    {
+      "startTime": 450,
+      "endTime": 455,
+      "text": "Coordinates: -50.098674, -85.839849 near Rommarter."
+    },
+    {
+      "startTime": 455,
+      "endTime": 460,
+      "text": "Coordinates: 44.867835, 46.560259 near Dinbrin."
+    },
+    {
+      "startTime": 460,
+      "endTime": 465,
+      "text": "Coordinates: 25.781777, 63.906890 near Kellon."
+    },
+    {
+      "startTime": 465,
+      "endTime": 470,
+      "text": "Coordinates: -52.992847, 0.063193 near Marrom."
+    },
+    {
+      "startTime": 470,
+      "endTime": 475,
+      "text": "Coordinates: -54.470427, 71.772519 near Valvelkel."
+    },
+    {
+      "startTime": 475,
+      "endTime": 480,
+      "text": "Coordinates: 43.125380, 35.670110 near Norkrelon."
+    }
+  ]
+}

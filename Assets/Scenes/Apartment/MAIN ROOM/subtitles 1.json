@@ -1,0 +1,27 @@
+[
+    {
+        "startTime": 8.0,
+        "endTime": 15.0,
+        "text": "This is the 5 o'clock report for the city of *****."
+    },
+    {
+        "startTime": 17.1,
+        "endTime": 20.0,
+        "text": "Three bears reported taking the southern road."
+    },
+    {
+        "startTime": 21.1,
+        "endTime": 23.5,
+        "text": "By foot."
+    },
+    {
+        "startTime": 25.6,
+        "endTime": 35.0,
+        "text": "According to reports no extra complications."
+    },
+    {
+        "startTime": 37.0,
+        "endTime": 40.0,
+        "text": "Search in tile D6."
+    }
+]

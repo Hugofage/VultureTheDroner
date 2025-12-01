@@ -1,0 +1,7 @@
+Model Data
+
+Verts: 244
+Faces: 236
+Tris: 452
+
+Textures: 2048x2048

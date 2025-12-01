@@ -1,0 +1,1005 @@
+{
+    "day": "transmission_01_loop",
+    "subtitles": [
+        {
+            "startTime": 0.0,
+            "endTime": 1.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 1.8,
+            "endTime": 3.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 3.6,
+            "endTime": 7.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 7.2,
+            "endTime": 10.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 10.0,
+            "endTime": 12.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 12.0,
+            "endTime": 13.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 13.8,
+            "endTime": 15.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 15.6,
+            "endTime": 19.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 19.2,
+            "endTime": 22.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 22.0,
+            "endTime": 24.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 24.0,
+            "endTime": 25.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 25.8,
+            "endTime": 27.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 27.6,
+            "endTime": 31.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 31.2,
+            "endTime": 34.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 34.0,
+            "endTime": 36.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 36.0,
+            "endTime": 37.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 37.8,
+            "endTime": 39.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 39.6,
+            "endTime": 43.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 43.2,
+            "endTime": 46.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 46.0,
+            "endTime": 48.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 48.0,
+            "endTime": 49.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 49.8,
+            "endTime": 51.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 51.6,
+            "endTime": 55.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 55.2,
+            "endTime": 58.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 58.0,
+            "endTime": 60.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 60.0,
+            "endTime": 61.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 61.8,
+            "endTime": 63.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 63.6,
+            "endTime": 67.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 67.2,
+            "endTime": 70.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 70.0,
+            "endTime": 72.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 72.0,
+            "endTime": 73.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 73.8,
+            "endTime": 75.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 75.6,
+            "endTime": 79.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 79.2,
+            "endTime": 82.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 82.0,
+            "endTime": 84.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 84.0,
+            "endTime": 85.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 85.8,
+            "endTime": 87.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 87.6,
+            "endTime": 91.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 91.2,
+            "endTime": 94.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 94.0,
+            "endTime": 96.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 96.0,
+            "endTime": 97.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 97.8,
+            "endTime": 99.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 99.6,
+            "endTime": 103.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 103.2,
+            "endTime": 106.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 106.0,
+            "endTime": 108.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 108.0,
+            "endTime": 109.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 109.8,
+            "endTime": 111.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 111.6,
+            "endTime": 115.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 115.2,
+            "endTime": 118.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 118.0,
+            "endTime": 120.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 120.0,
+            "endTime": 121.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 121.8,
+            "endTime": 123.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 123.6,
+            "endTime": 127.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 127.2,
+            "endTime": 130.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 130.0,
+            "endTime": 132.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 132.0,
+            "endTime": 133.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 133.8,
+            "endTime": 135.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 135.6,
+            "endTime": 139.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 139.2,
+            "endTime": 142.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 142.0,
+            "endTime": 144.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 144.0,
+            "endTime": 145.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 145.8,
+            "endTime": 147.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 147.6,
+            "endTime": 151.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 151.2,
+            "endTime": 154.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 154.0,
+            "endTime": 156.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 156.0,
+            "endTime": 157.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 157.8,
+            "endTime": 159.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 159.6,
+            "endTime": 163.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 163.2,
+            "endTime": 166.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 166.0,
+            "endTime": 168.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 168.0,
+            "endTime": 169.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 169.8,
+            "endTime": 171.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 171.6,
+            "endTime": 175.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 175.2,
+            "endTime": 178.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 178.0,
+            "endTime": 180.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 180.0,
+            "endTime": 181.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 181.8,
+            "endTime": 183.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 183.6,
+            "endTime": 187.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 187.2,
+            "endTime": 190.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 190.0,
+            "endTime": 192.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 192.0,
+            "endTime": 193.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 193.8,
+            "endTime": 195.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 195.6,
+            "endTime": 199.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 199.2,
+            "endTime": 202.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 202.0,
+            "endTime": 204.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 204.0,
+            "endTime": 205.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 205.8,
+            "endTime": 207.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 207.6,
+            "endTime": 211.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 211.2,
+            "endTime": 214.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 214.0,
+            "endTime": 216.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 216.0,
+            "endTime": 217.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 217.8,
+            "endTime": 219.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 219.6,
+            "endTime": 223.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 223.2,
+            "endTime": 226.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 226.0,
+            "endTime": 228.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 228.0,
+            "endTime": 229.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 229.8,
+            "endTime": 231.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 231.6,
+            "endTime": 235.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 235.2,
+            "endTime": 238.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 238.0,
+            "endTime": 240.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 240.0,
+            "endTime": 241.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 241.8,
+            "endTime": 243.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 243.6,
+            "endTime": 247.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 247.2,
+            "endTime": 250.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 250.0,
+            "endTime": 252.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 252.0,
+            "endTime": 253.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 253.8,
+            "endTime": 255.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 255.6,
+            "endTime": 259.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 259.2,
+            "endTime": 262.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 262.0,
+            "endTime": 264.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 264.0,
+            "endTime": 265.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 265.8,
+            "endTime": 267.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 267.6,
+            "endTime": 271.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 271.2,
+            "endTime": 274.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 274.0,
+            "endTime": 276.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 276.0,
+            "endTime": 277.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 277.8,
+            "endTime": 279.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 279.6,
+            "endTime": 283.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 283.2,
+            "endTime": 286.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 286.0,
+            "endTime": 288.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 288.0,
+            "endTime": 289.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 289.8,
+            "endTime": 291.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 291.6,
+            "endTime": 295.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 295.2,
+            "endTime": 298.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 298.0,
+            "endTime": 300.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 300.0,
+            "endTime": 301.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 301.8,
+            "endTime": 303.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 303.6,
+            "endTime": 307.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 307.2,
+            "endTime": 310.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 310.0,
+            "endTime": 312.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 312.0,
+            "endTime": 313.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 313.8,
+            "endTime": 315.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 315.6,
+            "endTime": 319.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 319.2,
+            "endTime": 322.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 322.0,
+            "endTime": 324.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 324.0,
+            "endTime": 325.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 325.8,
+            "endTime": 327.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 327.6,
+            "endTime": 331.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 331.2,
+            "endTime": 334.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 334.0,
+            "endTime": 336.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 336.0,
+            "endTime": 337.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 337.8,
+            "endTime": 339.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 339.6,
+            "endTime": 343.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 343.2,
+            "endTime": 346.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 346.0,
+            "endTime": 348.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 348.0,
+            "endTime": 349.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 349.8,
+            "endTime": 351.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 351.6,
+            "endTime": 355.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 355.2,
+            "endTime": 358.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 358.0,
+            "endTime": 360.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 360.0,
+            "endTime": 361.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 361.8,
+            "endTime": 363.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 363.6,
+            "endTime": 367.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 367.2,
+            "endTime": 370.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 370.0,
+            "endTime": 372.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 372.0,
+            "endTime": 373.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 373.8,
+            "endTime": 375.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 375.6,
+            "endTime": 379.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 379.2,
+            "endTime": 382.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 382.0,
+            "endTime": 384.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 384.0,
+            "endTime": 385.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 385.8,
+            "endTime": 387.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 387.6,
+            "endTime": 391.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 391.2,
+            "endTime": 394.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 394.0,
+            "endTime": 396.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 396.0,
+            "endTime": 397.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 397.8,
+            "endTime": 399.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 399.6,
+            "endTime": 403.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 403.2,
+            "endTime": 406.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 406.0,
+            "endTime": 408.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 408.0,
+            "endTime": 409.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 409.8,
+            "endTime": 411.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 411.6,
+            "endTime": 415.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 415.2,
+            "endTime": 418.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 418.0,
+            "endTime": 420.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 420.0,
+            "endTime": 421.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 421.8,
+            "endTime": 423.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 423.6,
+            "endTime": 427.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 427.2,
+            "endTime": 430.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 430.0,
+            "endTime": 432.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 432.0,
+            "endTime": 433.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 433.8,
+            "endTime": 435.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 435.6,
+            "endTime": 439.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 439.2,
+            "endTime": 442.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 442.0,
+            "endTime": 444.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 444.0,
+            "endTime": 445.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 445.8,
+            "endTime": 447.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 447.6,
+            "endTime": 451.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 451.2,
+            "endTime": 454.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 454.0,
+            "endTime": 456.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 456.0,
+            "endTime": 457.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 457.8,
+            "endTime": 459.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 459.6,
+            "endTime": 463.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 463.2,
+            "endTime": 466.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 466.0,
+            "endTime": 468.0,
+            "text": "Proceed when ready."
+        },
+        {
+            "startTime": 468.0,
+            "endTime": 469.8,
+            "text": "Broadcast incoming."
+        },
+        {
+            "startTime": 469.8,
+            "endTime": 471.6,
+            "text": "We have a delivery request available."
+        },
+        {
+            "startTime": 471.6,
+            "endTime": 475.2,
+            "text": "Pickup location: the Ogleson Building, the second tallest building in the city."
+        },
+        {
+            "startTime": 475.2,
+            "endTime": 478.0,
+            "text": "Delivery location: the north side of the radio tower."
+        },
+        {
+            "startTime": 478.0,
+            "endTime": 480.0,
+            "text": "Proceed when ready."
+        }
+    ]
+}
